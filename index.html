@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FESTX 2025 - Treasure Hunt Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <img src="college_logo.png" alt="College Logo" class="college-logo">
+    
+    <div class="treasure-decorations">
+        <div class="boat-decoration">⛵</div>
+        <div class="anchor-decoration">⚓</div>
+        <div class="compass-decoration">🧭</div>
+        <div class="chest-decoration">🏴‍☠️</div>
+        <div class="coin-decoration">🪙</div>
+        <div class="key-decoration">🗝️</div>
+    </div>
+
+    <div class="container">
+        <div id="intro-screen" class="screen active">
+            <img src="festx_logo.png" alt="FESTX 2025" id="festx-logo" class="festx-logo-intro">
+            <button id="play-btn" class="play-button hidden">
+                <span class="play-icon">▶</span>
+                <span class="play-text">Start Adventure</span>
+            </button>
+        </div>
+
+        <div id="name-screen" class="screen">
+            <div class="treasure-chest">
+                <h1>⛵ Ahoy, Adventurer! ⛵</h1>
+                <p class="subtitle">What be the name of yer crew?</p>
+                <div class="input-group">
+                    <label for="team-name">Enter Your Team Name:</label>
+                    <input type="text" id="team-name" placeholder="Captain's Crew" maxlength="30">
+                    <button id="start-btn" class="btn-primary">Set Sail! ⚓</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <img src="festx_logo.png" alt="FESTX" class="festx-logo-corner">
+            
+            <div class="game-header">
+                <h2 id="team-display"></h2>
+                <div class="progress-info">
+                    <span>⚓ Treasure <span id="current-celebrity">1</span> of <span id="total-celebrities">11</span></span>
+                </div>
+            </div>
+
+            <div class="clue-container">
+                <div class="ship-waves">🌊🌊🌊</div>
+                <div class="scroll-wrapper">
+                    <div id="clue-text" class="clue-scroll">🗺️</div>
+                </div>
+                <div class="timer-bar">
+                    <div id="timer-fill" class="timer-fill"></div>
+                    <span class="timer-icon">⏳</span>
+                </div>
+                <p class="clue-info">🔍 Clue <span id="current-clue">1</span> of 5</p>
+            </div>
+
+            <div id="answer-section" class="answer-section hidden">
+                <h3>🗝️ Who guards this treasure? 🗝️</h3>
+                <input type="text" id="answer-input" placeholder="Type the legendary name...">
+                <button id="submit-btn" class="btn-primary">Unlock Treasure 🏴‍☠️</button>
+            </div>
+
+            <div id="result-section" class="result-section hidden">
+                <div id="result-message"></div>
+                <button id="next-btn" class="btn-primary">Next Treasure ⛵</button>
+            </div>
+        </div>
+
+        <div id="end-screen" class="screen">
+            <div class="treasure-chest">
+                <h1>🏆 Legendary Pirate! 🏆</h1>
+                <p id="final-message" class="final-message"></p>
+                <button id="restart-btn" class="btn-primary">New Voyage ⚓</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
